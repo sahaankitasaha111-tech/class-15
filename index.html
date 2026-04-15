@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js form validation</title>
+</head>
+<body>
+    <form onsubmit="return test()">
+        <input type="text" id="user_name" placeholder="Your Name"> <br><br>
+        <input type="email" id="User_email" placeholder="Your email"> <br><br>
+         <input type="text" id="user_contact" placeholder="Your Contact"> <br><br>
+          <input type="text" id="User_message" placeholder="Your Message"> <br><br>
+        <button type="submit">Click</button> 
+    </form>
+    <script>
+        function test(){
+            let a = document.getElementById('user_name').value.trim();
+            let b = document.getElementById('User_email').value.trim();
+            let c = document.getElementById('user_contact').value.trim();
+            let d = document.getElementById('User_message').value.trim();
+
+            if (a ===''){
+                alert('Please enter your name');
+                return false;
+            }
+            if (b ===''){
+                alert('Please enter your email');
+                return false;
+            }
+            if (c ===''){
+                alert('Please enter your contact');
+                return false;
+            }
+            if (d ===''){
+                alert('Please enter your message');
+                return false;
+            }
+            alert('Thank you')
+            return true
+        }
+    </script>
+</body>
+</html>
